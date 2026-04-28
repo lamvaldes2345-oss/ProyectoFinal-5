@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Crear Cuenta | Olympus Cloud</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="signup-container">
+        <div class="info-side">
+            <img src="{{ url_for('static', filename='imagenes/img1.png') }}" class="logo-grande">
+            <h1>Únete al Olimpo</h1>
+            <p>Comienza a proteger tus archivos hoy mismo.</p>
+        </div>
+
+        <div class="form-side">
+            <h2>Crear Cuenta</h2>
+            <form action="/" method="POST">
+                <label>Nombre Completo</label>
+                <input type="text" name="nombre" placeholder="Ej. Juan Pérez" required>
+
+                <label>Correo</label>
+                <input type="email" name="correo" placeholder="correo@ejemplo.com" required>
+
+                <label for="plan">Selecciona tu Plan</label>
+                <select name="plan" id="plan">
+                    <option value="basico">Básico (20GB - Gratis)</option>
+                    <option value="premium">Premium (1TB - $99/mes)</option>
+                    <option value="olympus">Limitless (Ilimitado - $249/mes)</option>
+                </select>
+
+                <label>Contraseña</label>
+                <input type="password" name="password" placeholder="Mínimo 8 caracteres" minlength="8" required>
+
+                <button type="submit" class="btn-submit">Crear Cuenta</button>
+            </form>
+            <p class="footer-text">
+                ¿Ya tienes cuenta? <a href="{{ url_for('login') }}">Inicia sesión</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

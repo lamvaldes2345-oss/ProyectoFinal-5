@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar Sesión | Olympus Cloud</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="signup-container">
+        <div class="info-side">
+            <img src="{{ url_for('static', filename='imagenes/img1.png') }}" alt="Logo Olympus" class="logo-grande">
+            <h1>The Olympus</h1>
+            <p>Tu nube segura, potente e imponente.</p>
+            <ul class="features">
+                <li>✅ Almacenamiento de alto nivel</li>
+                <li>✅ Seguridad encriptada</li>
+                <li>✅ Acceso rápido 24/7</li>
+            </ul>
+        </div>
+
+        <div class="form-side">
+            <h2>Iniciar Sesión</h2>
+            <form action="/login" method="POST">
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" name="correo" id="correo" placeholder="usuario@correo.com" required>
+
+                <label for="password">Contraseña</label>
+                <input type="password" name="password" id="password" placeholder="Ingresa tu clave" required>
+
+                <button type="submit" class="btn-submit">Entrar al Olimpo</button>
+            </form>
+
+            <p class="footer-text">
+                ¿No tienes cuenta? <a href="{{ url_for('index') }}">Regístrate ahora</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

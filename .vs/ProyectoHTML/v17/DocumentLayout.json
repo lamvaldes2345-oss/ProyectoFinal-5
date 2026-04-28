@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|solutionrelative:templates\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\app.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|solutionrelative:app.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|solutionrelative:templates\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\static\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|solutionrelative:static\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D031E610-D813-43B5-A06E-0C0B08B09644}|ProyectoHTML.pyproj|solutionrelative:templates\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dashboard.html",
+              "DocumentMoniker": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\dashboard.html",
+              "RelativeDocumentMoniker": "templates\\dashboard.html",
+              "ToolTip": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\dashboard.html",
+              "RelativeToolTip": "templates\\dashboard.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-20T23:19:01.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\index.html",
+              "RelativeDocumentMoniker": "templates\\index.html",
+              "ToolTip": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\index.html",
+              "RelativeToolTip": "templates\\index.html",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwCoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-20T22:13:14.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\static\\style.css",
+              "RelativeDocumentMoniker": "static\\style.css",
+              "ToolTip": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\static\\style.css",
+              "RelativeToolTip": "static\\style.css",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAkwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-20T22:13:37.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "login.html",
+              "DocumentMoniker": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\login.html",
+              "RelativeDocumentMoniker": "templates\\login.html",
+              "ToolTip": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\templates\\login.html",
+              "RelativeToolTip": "templates\\login.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-04-20T21:39:58.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "app.py",
+              "DocumentMoniker": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\app.py",
+              "RelativeDocumentMoniker": "app.py",
+              "ToolTip": "C:\\Users\\alexd\\OneDrive\\Documentos\\ProyectoHTML\\app.py",
+              "RelativeToolTip": "app.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-04-20T21:37:42.399Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
